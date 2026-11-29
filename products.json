@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:02:33.038Z",
+  "updatedAt": "2026-11-29T22:04:06.365Z",
   "products": [
     {
       "id": 167182802,
@@ -96,14 +96,6 @@
       "image": "products/166446484.jpg",
       "url": "https://ascoral.base.shop/items/166446484",
       "listOrder": 13
-    },
-    {
-      "id": 166224777,
-      "title": "AC.05　ヤスリミドリイシ　グリーン　",
-      "price": 14300,
-      "image": "products/166224777.jpg",
-      "url": "https://ascoral.base.shop/items/166224777",
-      "listOrder": 14
     },
     {
       "id": 166224662,
@@ -360,14 +352,6 @@
       "image": "products/164543406.jpg",
       "url": "https://ascoral.base.shop/items/164543406",
       "listOrder": 47
-    },
-    {
-      "id": 164543234,
-      "title": "EC.03　ウスコモンピンク",
-      "price": 11550,
-      "image": "products/164543234.jpg",
-      "url": "https://ascoral.base.shop/items/164543234",
-      "listOrder": 48
     },
     {
       "id": 164438776,
