@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asbexoriginal-ascoral.github.io/coral-shop/sitemap.xml
