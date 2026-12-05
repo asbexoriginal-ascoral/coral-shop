@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:18:47.304Z",
+  "updatedAt": "2026-12-05T22:08:31.581Z",
   "products": [
     {
       "id": 167869628,
@@ -874,28 +874,12 @@
       "listOrder": 142
     },
     {
-      "id": 152358297,
-      "title": "FU.01　カクオオトゲキクメイシ　Aグレード12",
-      "price": 5500,
-      "image": "products/152358297.jpg",
-      "url": "https://ascoral.base.shop/items/152358297",
-      "listOrder": 143
-    },
-    {
       "id": 152358255,
       "title": "FU.01　カクオオトゲキクメイシ　Aグレード11",
       "price": 5500,
       "image": "products/152358255.jpg",
       "url": "https://ascoral.base.shop/items/152358255",
       "listOrder": 144
-    },
-    {
-      "id": 152357528,
-      "title": "FU.01　カクオオトゲキクメイシ　Aグレード9",
-      "price": 5500,
-      "image": "products/152357528.jpg",
-      "url": "https://ascoral.base.shop/items/152357528",
-      "listOrder": 146
     },
     {
       "id": 152357419,
