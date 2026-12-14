@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:49:14.520Z",
+  "updatedAt": "2026-12-14T05:26:48.889Z",
   "products": [
     {
       "id": 168887545,
@@ -184,14 +184,6 @@
       "image": "products/167092884.jpg",
       "url": "https://ascoral.base.shop/items/167092884",
       "listOrder": 25
-    },
-    {
-      "id": 166538725,
-      "title": "ED.05　タコアシサンゴ　ノーマル　1ヘッド",
-      "price": 5500,
-      "image": "products/166538725.jpg",
-      "url": "https://ascoral.base.shop/items/166538725",
-      "listOrder": 27
     },
     {
       "id": 166538617,
@@ -752,14 +744,6 @@
       "image": "products/157692231.jpg",
       "url": "https://ascoral.base.shop/items/157692231",
       "listOrder": 113
-    },
-    {
-      "id": 157690927,
-      "title": "AW.03　コエダナガレハナサンゴ",
-      "price": 3960,
-      "image": "products/157690927.jpg",
-      "url": "https://ascoral.base.shop/items/157690927",
-      "listOrder": 118
     },
     {
       "id": 156595046,
