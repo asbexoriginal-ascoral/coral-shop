@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:29:39.334Z",
+  "updatedAt": "2026-12-19T19:01:57.220Z",
   "products": [
     {
       "id": 169950423,
@@ -96,14 +96,6 @@
       "image": "products/168339486.jpg",
       "url": "https://ascoral.base.shop/items/168339486",
       "listOrder": 12
-    },
-    {
-      "id": 168339410,
-      "title": "EG.05　ハナサンゴ　ドラゴンソウル2ヘッド",
-      "price": 13200,
-      "image": "products/168339410.jpg",
-      "url": "https://ascoral.base.shop/items/168339410",
-      "listOrder": 13
     },
     {
       "id": 168339366,
